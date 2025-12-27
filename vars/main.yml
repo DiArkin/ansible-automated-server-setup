@@ -1,0 +1,3 @@
+app_user: dia
+app_dir: /opt/myapp
+http_port: 8081
